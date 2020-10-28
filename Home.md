@@ -32,7 +32,7 @@ _Major:_ Computer Science and Engineering
 _GitHub:_ https://github.com/ntjoar
 
 ### Nelson Chong
-_Major:_ Computer Science and Engineering
+_Major:_ Computer Science
 
 _GitHub:_ https://github.com/guangchun324
 
