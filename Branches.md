@@ -22,3 +22,5 @@ The two branches that should only be filled with pull requests instead of pushes
 
 > d. `git push origin <my_branch>`
 5. Check that your branch has received the changes (HINT: If you make each message unique, you can just check if your message appears with your push)
+
+*See also:* [Issues and Projects](https://github.com/ntjoar/CS130Project/wiki/Issues-and-Projects)
