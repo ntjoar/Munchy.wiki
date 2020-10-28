@@ -18,3 +18,7 @@ If it is your first time using Fork, you'll come to a page that says Repository 
 10. Once all files you want to stage are added, type in a commit message and click `Commit`
 11. At the top bar you will see three buttons connected to one another. In order, from left to right, they are `fetch`, `pull`, `push`.
 > Use each button as necessary
+
+*See also:* [Branches](https://github.com/ntjoar/CS130Project/wiki/Branches)
+
+*See also:* [Issues and Projects](https://github.com/ntjoar/CS130Project/wiki/Issues-and-Projects)
