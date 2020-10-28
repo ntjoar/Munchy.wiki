@@ -1,5 +1,3 @@
-Our last tutorial: [Pull Requests and Reviews](https://github.com/ibsadev/IBSAWeb/wiki/Pull-Requests-and-Reviews)
-
 All of our assignments remaining will be stored in two tabs above: "Issues" and "Projects"
 
 # Issues
@@ -24,7 +22,6 @@ In the "Projects" tab, you will see two projects. These projects are open but re
 - Once a PR has been generated, move your issue into "Review in progress"
 > From here on out, you will not touch that card unless you are a reviewer
 - Reviewers: Once you have reviewed and approved the PR, move the card into "Reviewer Approved"
-- ONLY move cards into "Done" once we have merged `submaster` into `master`
 
 # Labels
 Labels help us organize what type of issues they are. They're even color-coded to make it easy for developers to identify what type of issue it is. The descriptions are given below:
@@ -38,7 +35,3 @@ Labels help us organize what type of issues they are. They're even color-coded t
 - question: Further information is requested
 - repo: GitHub Repository Upkeep
 - wontfix: This will not be worked on
-
-Wait... That's pretty much it. I don't know what else to write. Go forth and code or test or whatever it is you're doing here! 
-
-Return [Home](https://github.com/ibsadev/IBSAWeb/wiki)
