@@ -35,3 +35,7 @@ Labels help us organize what type of issues they are. They're even color-coded t
 - question: Further information is requested
 - repo: GitHub Repository Upkeep
 - wontfix: This will not be worked on
+
+*See also:* [Branches](https://github.com/ntjoar/CS130Project/wiki/Branches)
+
+*A helpful tool:* [Fork](https://github.com/ntjoar/CS130Project/wiki/Fork)
