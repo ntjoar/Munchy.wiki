@@ -2,6 +2,7 @@
 - [Branches](https://github.com/ntjoar/CS130Project/wiki/Branches)
 - [Issues and Projects](https://github.com/ntjoar/CS130Project/wiki/Issues-and-Projects)
 - [Fork](https://github.com/ntjoar/CS130Project/wiki/Fork)
+- [File Heirarchy](https://github.com/ntjoar/CS130Project/wiki/File-Heirarchy)
 - [When2Meet](https://www.when2meet.com/?10188257-I4vHm)
 
 ## About
