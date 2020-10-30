@@ -22,3 +22,5 @@ If it is your first time using Fork, you'll come to a page that says Repository 
 *See also:* [Branches](https://github.com/ntjoar/CS130Project/wiki/Branches)
 
 *See also:* [Issues and Projects](https://github.com/ntjoar/CS130Project/wiki/Issues-and-Projects)
+
+*See also:* [File Heirarchy](https://github.com/ntjoar/CS130Project/wiki/File-Heirarchy)
