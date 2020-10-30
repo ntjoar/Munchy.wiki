@@ -19,8 +19,8 @@ If it is your first time using Fork, you'll come to a page that says Repository 
 11. At the top bar you will see three buttons connected to one another. In order, from left to right, they are `fetch`, `pull`, `push`.
 > Use each button as necessary
 
-*See also:* [Branches](https://github.com/ntjoar/CS130Project/wiki/Branches)
+*See also:* [Branches](https://github.com/ntjoar/Munchy/wiki/Branches)
 
-*See also:* [Issues and Projects](https://github.com/ntjoar/CS130Project/wiki/Issues-and-Projects)
+*See also:* [Issues and Projects](https://github.com/ntjoar/Munchy/wiki/Issues-and-Projects)
 
-*See also:* [File Heirarchy](https://github.com/ntjoar/CS130Project/wiki/File-Heirarchy)
+*See also:* [File Heirarchy](https://github.com/ntjoar/Munchy/wiki/File-Heirarchy)
