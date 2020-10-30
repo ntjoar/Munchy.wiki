@@ -25,4 +25,6 @@ The two branches that should only be filled with pull requests instead of pushes
 
 *See also:* [Issues and Projects](https://github.com/ntjoar/CS130Project/wiki/Issues-and-Projects)
 
+*See also:* [File Heirarchy](https://github.com/ntjoar/CS130Project/wiki/File-Heirarchy)
+
 *A helpful tool:* [Fork](https://github.com/ntjoar/CS130Project/wiki/Fork)
