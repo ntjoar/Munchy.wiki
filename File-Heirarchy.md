@@ -30,3 +30,9 @@ This should be updated as we update our code design.
 |
 |-- README
 ```
+
+*See also:* [Branches](https://github.com/ntjoar/CS130Project/wiki/Branches)
+
+*See also:* [Issues and Projects](https://github.com/ntjoar/CS130Project/wiki/Issues-and-Projects)
+
+*A helpful tool:* [Fork](https://github.com/ntjoar/CS130Project/wiki/Fork)
